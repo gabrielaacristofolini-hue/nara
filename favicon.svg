@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#1E3B30"/>
-  <text x="32" y="45" font-family="Georgia, 'Libre Caslon Display', serif" font-size="36" fill="#CDE7BE" text-anchor="middle">N</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#1E3B30"/><path fill="#CDE7BE" stroke="#CDE7BE" stroke-width="34" stroke-linejoin="round" transform="translate(13.057 49.184) scale(0.05099 -0.05099)" d="M718 690V682L646 674Q622 671 614.0 662.0Q606 653 606 629V-16H596L147 621H143V61Q143 37 149.0 27.5Q155 18 173 16L244 8V0H25V8L97 16Q115 18 121.0 27.5Q127 37 127 61V643L123 649Q109 669 96.5 675.5Q84 682 60 682H43V690H192L586 138H590V629Q590 653 584.0 663.0Q578 673 560 674L479 682V690Z"/></svg>
